@@ -1,0 +1,24 @@
+TELEGRAM QUIZ BOTNI ISHGA TUSHIRISH
+
+1. Node.js (LTS, 18 yoki undan yangi) o'rnating: https://nodejs.org
+
+2. Zip faylni oching (Windowsda: o'ng tugma > "Extract All").
+
+3. Telegramda @BotFather > /newbot > bot nomini yozing > token oling.
+
+4. quizbot papkasi ichida token.txt fayl yarating va ichiga faqat tokenni yozing.
+   Tokenni hech kimga yubormang.
+
+5. Ishga tushirish:
+   Windows: quizbot papkasini oching, manzil qatoriga cmd deb yozib Enter bosing, keyin:
+       node bot.js
+   Mac/Linux:
+       node bot.js
+
+6. Telegramda botingizga /start yuboring. Testni to'xtatish: /stop
+
+ESLATMA
+- Bot faqat shu oyna ochiq, kompyuter yoqiq va internet bor paytda ishlaydi.
+- Bot qayta ishga tushsa, davom etayotgan testlar o'chadi.
+- Botni topgan har qanday odam undan foydalana oladi.
+- Savollar questions.json faylida. "correct" - to'g'ri variant raqami, sanash 0 dan boshlanadi.
